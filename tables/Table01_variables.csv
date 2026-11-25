@@ -1,0 +1,10 @@
+Domain,Variables,Description
+Digital practice,"T4DRTWCI, T4DRTIIA",Digital tools for whole-class instruction and for individualised instruction and assessment.
+Self-efficacy,"T4SECLS, T4SEINS, T4SEENG","Self-efficacy in classroom management, in instruction, and in student engagement."
+Instructional practice,"T4CLAIN, T4COGAC, T4CLASM, T4ADLE, T4PBLE, T4FULFIL","Clarity of instruction, cognitive activation, classroom-management practice, adaptive learning, progression-based learning, and fulfilment of lesson aims."
+Collaboration and autonomy,"T4EXINF, T4COLES, T4AUTCH","Exchange of information and ideas, professional collaboration in lessons, and instructional autonomy."
+Well-being and stress,"T4WELS, T4WLOADT, T4STBEH","Workplace well-being and stress, workload-related stress, and student-behaviour-related stress."
+Job satisfaction,"T4JOBSAT, T4JOYTCH",Overall job satisfaction and joy of teaching.
+PD target,T4PDGENP,General-pedagogy PD need; a median split defines the supervised learning target.
+Excluded,"T4PDSUBMP, T4PDIV","Sibling PD-need scales, removed from the predictor set (rho approx. 0.81 with the target)."
+Teacher background,"T4TAGEGR, T4THEDAT, T4TYQUAL, T4TYEXPE, T4TNSCH, T4TCSIZE","Age group, education, qualification, experience, tenure at school, and target class size. Used as predictors and for external validation, not for clustering."

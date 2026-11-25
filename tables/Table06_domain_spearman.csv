@@ -1,0 +1,7 @@
+Domain,(1),(2),(3),(4),(5),(6)
+(1) Digital practice,1.0,,,,,
+(2) Self-efficacy,0.275,1.0,,,,
+(3) Instr. practice,0.383,0.475,1.0,,,
+(4) Collab./autonomy,0.33,0.396,0.404,1.0,,
+(5) Well-being/stress,-0.077,-0.101,-0.088,-0.14,1.0,
+(6) Job satisfaction,0.136,0.328,0.283,0.288,-0.315,1.0

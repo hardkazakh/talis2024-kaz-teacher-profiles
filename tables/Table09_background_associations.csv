@@ -1,0 +1,7 @@
+Variable,Chi_square,df,p,Cramers_V
+T4TAGEGR (age),42.69,12,<.001,0.044
+T4TCSIZE (class size),28.83,9,<.001,0.044
+T4THEDAT (education),10.53,12,.570,0.027
+T4TYEXPE (experience),10.47,9,.314,0.022
+T4TNSCH (school tenure),8.65,6,.194,0.024
+T4TYQUAL (qualification),4.5,6,.609,0.057

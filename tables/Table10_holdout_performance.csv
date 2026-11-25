@@ -1,0 +1,6 @@
+Model,Threshold,Accuracy,Precision,Recall,F1,ROC_AUC,Average_precision
+Logistic Regression,0.347,0.6,0.562,0.898,0.692,0.688,0.658
+XGBoost,0.24,0.583,0.549,0.923,0.688,0.68,0.634
+LightGBM,0.064,0.575,0.543,0.936,0.687,0.677,0.641
+Random Forest,0.322,0.563,0.535,0.936,0.681,0.696,0.66
+MLP (deep baseline),0.26,0.559,0.534,0.921,0.676,0.675,0.649

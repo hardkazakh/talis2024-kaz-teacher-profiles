@@ -1,0 +1,16 @@
+Rank,Feature,Description,Mean_abs_SHAP
+1,T4DRTWCI,Digital: whole-class,0.279
+2,T4SEENG,Efficacy: engagement,0.274
+3,T4CLASM,Classroom-mgmt practice,0.225
+4,T4COLES,Prof. collaboration,0.197
+5,T4FULFIL,Fulfilment of aims,0.177
+6,T4AUTCH,Instructional autonomy,0.174
+7,T4PBLE,Progression-based learning,0.133
+8,T4SEINS,Efficacy: instruction,0.132
+9,T4COGAC,Cognitive activation,0.126
+10,T4DRTIIA,Digital: individualised,0.124
+11,T4JOBSAT,Job satisfaction,0.121
+12,T4WLOADT,Workload stress,0.119
+13,T4SECLS,Efficacy: classroom mgmt,0.119
+14,T4WELS,Workplace well-being/stress,0.091
+15,T4ADLE,Adaptive learning,0.087

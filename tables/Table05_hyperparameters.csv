@@ -1,0 +1,6 @@
+Model,Selected_configuration
+Logistic Regression,C = 0.59; class_weight = balanced; max_iter = 5000
+Random Forest,n_estimators = 421; max_depth = 11; min_samples_leaf = 7; max_features = 0.72
+XGBoost,n_estimators = 460; max_depth = 6; learning_rate = 0.042; subsample = 0.86; colsample = 0.95; min_child_weight = 5; lambda = 1.52
+LightGBM,n_estimators = 595; learning_rate = 0.096; num_leaves = 67; max_depth = 11; subsample = 0.99; colsample = 0.80; lambda = 2.93
+MLP,"three hidden layers with batch normalisation, dropout and ReLU activations; Adam at 1e-3; binary cross-entropy; early stopping on validation loss"

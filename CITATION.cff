@@ -36,3 +36,25 @@ references:
       - name: OECD
     year: 2025
     url: "https://www.oecd.org/en/data/datasets/talis-2024-database.html"
+preferred-citation:
+  type: article
+  title: "Person-Centred Modelling of Teacher Professional Competence with Explainable Machine Learning"
+  authors:
+    - family-names: Baizhanov
+      given-names: Nurseit
+    - family-names: Sharimbayev
+      given-names: Batyr
+    - family-names: Shinetova
+      given-names: Lyazzat
+    - family-names: Khamitova
+      given-names: Kamshat
+    - family-names: Kazin
+      given-names: Aiken
+    - family-names: Akhmetov
+      given-names: Adil
+  journal: "Algorithms"
+  year: 2026
+  volume: 19
+  issue: 12
+  start: 1138
+  doi: 10.3390/a19121138

@@ -2,7 +2,7 @@
 
 This repository holds the minimal dataset, metadata and code supporting the article:
 
-> Baizhanov, N.; Sharimbayev, B.; Shinetova, L.; Khamitova, K.; Kazin, A.; Akhmetov, A. Person-Centred Modelling of Teacher Professional Competence with Explainable Machine Learning. *Algorithms* (submitted, 2026).
+> Baizhanov, N.; Sharimbayev, B.; Shinetova, L.; Khamitova, K.; Kazin, A.; Akhmetov, A. Person-Centred Modelling of Teacher Professional Competence with Explainable Machine Learning. *Algorithms* **2026**, *19*(12), 1138. https://doi.org/10.3390/a19121138
 
 The study analyses the OECD Teaching and Learning International Survey (TALIS) 2024 ISCED level 2 teacher public-use file for Kazakhstan (7,360 teachers). It applies three methods:
 
